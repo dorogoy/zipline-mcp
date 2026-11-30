@@ -6,6 +6,13 @@
 * **userFiles:** add get/update/delete user file tools ([f49ce5e](https://github.com/dorogoy/zipline-mcp/commit/f49ce5eb0e0b558e99b3b329f07da73c935fe375))
 * **userFiles:** add list_user_files tool and tests ([85b67fa](https://github.com/dorogoy/zipline-mcp/commit/85b67fa310c78847dcb7def1fdb16d27fcc463cd))
 
+## [1.12.41](https://github.com/dorogoy/zipline-mcp/compare/v1.12.40...v1.12.41) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** bump typescript-eslint from 8.73.0 to 8.74.0 ([3419766](https://github.com/dorogoy/zipline-mcp/commit/3419766dd8d7ac8c099ed2efa953f5d9aaef3500))
+
 ## [1.12.40](https://github.com/dorogoy/zipline-mcp/compare/v1.12.39...v1.12.40) (2026-11-22)
 
 
