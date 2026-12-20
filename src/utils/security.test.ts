@@ -212,9 +212,7 @@ describe('Security Utils', () => {
     });
 
     it('should return false for undefined paths', () => {
-      expect(
-        validateSandboxPath(undefined as unknown as string, userSandbox)
-      ).toBe(false);
+      expect(validateSandboxPath(undefined, userSandbox)).toBe(false);
     });
 
     it('should handle case-sensitive path comparisons on Unix', () => {
