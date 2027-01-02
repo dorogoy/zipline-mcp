@@ -6,6 +6,13 @@
 * **userFiles:** add get/update/delete user file tools ([f49ce5e](https://github.com/dorogoy/zipline-mcp/commit/f49ce5eb0e0b558e99b3b329f07da73c935fe375))
 * **userFiles:** add list_user_files tool and tests ([85b67fa](https://github.com/dorogoy/zipline-mcp/commit/85b67fa310c78847dcb7def1fdb16d27fcc463cd))
 
+## [1.12.42](https://github.com/dorogoy/zipline-mcp/compare/v1.12.41...v1.12.42) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** bump minimatch ([89e7d82](https://github.com/dorogoy/zipline-mcp/commit/89e7d82f07cd3a108b65ed4e19957bb79d227691))
+
 ## [1.12.41](https://github.com/dorogoy/zipline-mcp/compare/v1.12.40...v1.12.41) (2026-12-23)
 
 
